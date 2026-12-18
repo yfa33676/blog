@@ -1,0 +1,10 @@
+baseURL = "https://blog.pages.dev/"
+languageCode = "ja"
+title = "blog"
+hasCJKLanguage = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  author = "えど"
