@@ -1,6 +1,6 @@
 # blog
 
-Hugo + Cloudflare Pages。
+Hugo + Cloudflare Workers（https://blog.e-do-kiriko.workers.dev）。
 
 ## 記事の書き方
 

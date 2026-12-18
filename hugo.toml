@@ -1,4 +1,4 @@
-baseURL = "https://blog-9k3.pages.dev/"
+baseURL = "https://blog.e-do-kiriko.workers.dev/"
 languageCode = "ja"
 title = "blog"
 hasCJKLanguage = true
