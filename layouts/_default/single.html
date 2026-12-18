@@ -4,4 +4,8 @@
   <time>{{ .Date.Format "2006-01-02" }}</time>
   {{ .Content }}
 </article>
+<nav class="post-nav">
+  {{ with .PrevInSection }}<a class="prev" href="{{ .RelPermalink }}"><span class="label">前の記事</span>{{ .Title }}</a>{{ end }}
+  {{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}"><span class="label">次の記事</span>{{ .Title }}</a>{{ end }}
+</nav>
 {{ end }}
