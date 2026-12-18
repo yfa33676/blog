@@ -1,10 +1,16 @@
 baseURL = "https://blog.e-do-kiriko.workers.dev/"
 languageCode = "ja"
-title = "blog"
+title = "e_do_blog"
 hasCJKLanguage = true
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
 
 [markup.goldmark.renderer]
   unsafe = true
 
 [params]
-  author = "えど"
+  author = "e_do_kiriko"
