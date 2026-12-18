@@ -1,10 +1,10 @@
 {{ define "main" }}
+{{ range (where .Site.RegularPages "Section" "posts").GroupByDate "2006" }}
+<h2 class="year">{{ .Key }}</h2>
 <ul class="posts">
-{{ range where .Site.RegularPages "Section" "posts" }}
-  <li>
-    <time>{{ .Date.Format "2006-01-02" }}</time>
-    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-  </li>
+{{ range .Pages }}
+  <li><a href="{{ .RelPermalink }}"><time>{{ .Date.Format "01-02" }}</time>{{ .Title }}</a></li>
 {{ end }}
 </ul>
+{{ end }}
 {{ end }}
