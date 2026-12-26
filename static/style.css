@@ -21,8 +21,8 @@
   }
 }
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif, "Segoe UI Emoji";
-  font-weight: 500;
+  font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "YuMincho", "Yu Mincho", "MS PMincho", serif, "Segoe UI Emoji";
+  font-weight: 400;
   color: var(--text);
   background: var(--bg);
   line-height: 1.85;
@@ -44,6 +44,10 @@ section {
   padding-bottom: 50px;
 }
 h1, h2, h3, h4, h5, h6 { color: var(--heading); margin: 0 0 16px; line-height: 1.4; font-weight: 700; }
+h1, h2, h3, h4, h5, h6, strong, em {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif, "Segoe UI Emoji";
+}
+strong { font-weight: 700; }
 h1 { font-size: 26px; }
 h2 { font-size: 19px; margin-top: 1.8em; }
 h3 { font-size: 16px; margin-top: 1.6em; }
