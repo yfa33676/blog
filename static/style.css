@@ -1,25 +1,16 @@
+/* One Dark Pro Monokai Darker (VS Code theme), reading-oriented mapping */
 :root {
-  --bg: #fcfcfa;
-  --text: #3a3a38;
-  --heading: #1f1f1e;
-  --muted: #9a9a94;
-  --link: #2f4b7c;
-  --border: #e6e4dc;
-  --code-bg: #f4f3ee;
-  --hover-bg: #f2f1ea;
+  color-scheme: dark;
+  --bg: #121212;
+  --text: #abb2bf;
+  --heading: #f8f8f0;
+  --muted: #5c6370;
+  --link: #61afef;
+  --border: #2c313a;
+  --code-bg: #181a1f;
+  --hover-bg: #181a1f;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #191a1c;
-    --text: #c9c9c4;
-    --heading: #ececea;
-    --muted: #7d7d78;
-    --link: #8fb0dd;
-    --border: #2e2f33;
-    --code-bg: #222326;
-    --hover-bg: #212226;
-  }
-}
+::selection { background: #3e4451; }
 body {
   font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "YuMincho", "Yu Mincho", "MS PMincho", serif, "Segoe UI Emoji";
   font-weight: 400;
